@@ -1,6 +1,6 @@
 ### Hi, I'm Kayra 👋
 
-You'll usually find me tinkering with ESP32 projects using C++ or building web applications with Next.js and Node.js. I use Linux and have a keen interest in learning networking fundamentals and exploring system internals.
+You'll usually find me tinkering projects using C++ or building web applications with Next.js and Node.js. I use Linux and have a keen interest in learning networking fundamentals and exploring system internals.
 
 ---
 
@@ -9,7 +9,7 @@ You'll usually find me tinkering with ESP32 projects using C++ or building web a
 - **Frontend & Web:** React, Next.js, Tailwind CSS, JavaScript, TypeScript
 - **Backend & Services:** Node.js, Express.js, Socket.io, Sanity.io, Supabase
 - **Embedded & Other:** C++, Python, ESP32 (PlatformIO / ESP-IDF)
-- **Environment & Tools:** Arch Linux / EndeavourOS, Git, Docker, Packet Tracer
+- **Environment & Tools:** Arch Linux / Git, Docker, Packet Tracer
 
 ---
 
