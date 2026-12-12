@@ -9,8 +9,9 @@
 <br/>
 
 <div align="center">
-  <!-- TryHackMe kullanıcı adın farklıysa kayradivrik kısmını kendi THM kullanıcı adınla değiştir -->
-  <img src="https://tryhackme-badges.s3.amazonaws.com/kayradivrik.png" alt="TryHackMe Badge" />
+  <a href="https://tryhackme.com/p/kayraSo">
+    <img src="https://tryhackme-badges.s3.amazonaws.com/kayraSo.png" alt="TryHackMe Badge" />
+  </a>
 </div>
 
 <br/>
